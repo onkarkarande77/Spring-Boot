@@ -6,7 +6,7 @@ import org.springframework.stereotype.Repository;
 import com.db.database.repo.bean.StudentBean;
 
 import jakarta.persistence.EntityManager;
-import jakarta.persistence.PersistenceContext;
+import jakarta.persistence.PersistenceContext; 
 import jakarta.transaction.Transactional;
 
 @Repository
